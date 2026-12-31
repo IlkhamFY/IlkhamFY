@@ -11,7 +11,7 @@ multi-objective bayesian optimization · gflownets · ml on experimental chemist
 
 <br>
 
-<a href="https://paretomol.com"><img src="https://raw.githubusercontent.com/IlkhamFY/paretomol/main/docs/images/pareto-front.webp" alt="ParetoMol comparing molecules across several properties" width="90%"></a>
+<a href="https://paretomol.com"><img src="assets/paretomol.gif" alt="ParetoMol live workspace: Pareto fronts, radar, and BOILED-Egg for EGFR leads" width="72%"></a>
 
 <sub>paretomol: pick molecules by every property at once, not one score</sub>
 
