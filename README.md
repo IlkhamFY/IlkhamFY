@@ -11,7 +11,7 @@ multi-objective bayesian optimization · gflownets · ml on experimental chemist
 
 <br>
 
-<a href="https://paretomol.com"><img src="assets/paretomol.gif" alt="Spinning 3D molecule on the ParetoMol landing page" width="70%"></a>
+<a href="https://paretomol.com"><img src="assets/paretomol.gif" alt="Spinning 3D molecule from ParetoMol" width="45%"></a>
 
 <sub>paretomol: pick molecules by every property at once, not one score</sub>
 
