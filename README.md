@@ -1,15 +1,28 @@
-### Ilkham Yabbarov
+<div align="center">
 
-Computational chemist at McMaster University (ChemAI Lab). NSERC CREATE AccelD trainee.
-I build open tools for multi-objective molecule design and open data for IR spectroscopy.
+### ilkham yabbarov
 
-**Projects**
+**i make molecules argue about tradeoffs until a pareto front falls out**
 
-- [ParetoMol](https://github.com/IlkhamFY/paretomol): free web app for multi-objective Pareto analysis of drug-like molecules. Published in *Digital Discovery* 2026 ([doi:10.1039/d6dd00366d](https://doi.org/10.1039/d6dd00366d)). Live at [paretomol.com](https://paretomol.com).
-- [IRexp](https://huggingface.co/datasets/ilkhamfy/IRexp): open dataset of 239,735 experimental IR band lists from open-access chemistry papers. v0.2 on Hugging Face and [Zenodo](https://doi.org/10.5281/zenodo.23463965).
-- [qSTCH-Set](https://github.com/IlkhamFY/qstch-set) and [STCH-BoTorch](https://github.com/IlkhamFY/stch-botorch-public): smooth Tchebycheff scalarization for many-objective Bayesian optimization in BoTorch.
-- [epistemic-foraging](https://github.com/IlkhamFY/epistemic-foraging): MCP server and CLI that gives AI agents verified literature evidence. On PyPI as [foragekit](https://pypi.org/project/foragekit/).
+computational chemist at [mcmaster chemai lab](https://chemai-lab.com/) · AccelD trainee<br>
+multi-objective bayesian optimization · gflownets · ml on experimental chemistry data
 
-**Contact**
+[ilkham.com](https://ilkham.com) &nbsp;·&nbsp; [x](https://x.com/ilkhamfy) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/ilkhamfy) &nbsp;·&nbsp; [email](mailto:ilkham@ilkham.com)
 
-[ilkham.com](https://ilkham.com) · ilkham@ilkham.com
+<br>
+
+<a href="https://paretomol.com"><img src="https://raw.githubusercontent.com/IlkhamFY/paretomol/main/docs/images/pareto-front.webp" alt="ParetoMol comparing molecules across several properties" width="90%"></a>
+
+<sub>paretomol: pick molecules by every property at once, not one score</sub>
+
+</div>
+
+<br>
+
+| | what it is | |
+|:--|:--|:--|
+| **[paretomol](https://paretomol.com)** | multi-objective molecule comparison in the browser. free, no account | [paper](https://doi.org/10.1039/d6dd00366d) · [code](https://github.com/IlkhamFY/paretomol) |
+| **[orexp](https://chemai-lab.com/orexp/)** | measured optical rotations mined from open-access papers | [data](https://huggingface.co/datasets/ilkhamfy/ORexp) · [code](https://github.com/IlkhamFY/ORexp) |
+| **[irexp](https://huggingface.co/datasets/ilkhamfy/IRexp)** | experimental infrared band lists, linked to structures | [code](https://github.com/IlkhamFY/IRexp) · [zenodo](https://doi.org/10.5281/zenodo.24117617) |
+| **[qstch-set](https://github.com/IlkhamFY/qstch-set)** | smooth tchebycheff bayesian optimization for many objectives, on botorch | [stch-botorch](https://github.com/IlkhamFY/stch-botorch-public) |
+| **[sanity](https://ilkhamfy.github.io/sanity/)** | checks equations in papers with sympy and lean, because "it trivially follows" is not a proof | [code](https://github.com/IlkhamFY/sanity) |
